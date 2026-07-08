@@ -194,7 +194,7 @@ const Hero = () => {
               className="absolute top-[5%] left-[10%] sm:top-[8%] sm:left-[18%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <Monitor className="text-[#10b981]" size={18} sm:size={24} />
+                <Monitor className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Developer</span>
             </motion.div>
@@ -204,7 +204,7 @@ const Hero = () => {
               className="absolute top-[10%] right-[15%] sm:top-[12%] sm:right-[22%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <Cloud className="text-[#10b981]" size={18} sm:size={24} />
+                <Cloud className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Bug Fix</span>
             </motion.div>
@@ -214,7 +214,7 @@ const Hero = () => {
               className="absolute top-[35%] -right-[5%] sm:right-[2%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <Users className="text-[#10b981]" size={18} sm:size={24} />
+                <Users className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Team Player</span>
             </motion.div>
@@ -224,7 +224,7 @@ const Hero = () => {
               className="absolute bottom-[15%] right-[0%] sm:bottom-[20%] sm:right-[5%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <GraduationCap className="text-[#10b981]" size={18} sm:size={24} />
+                <GraduationCap className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Student</span>
             </motion.div>
@@ -235,7 +235,7 @@ const Hero = () => {
               className="absolute bottom-[18%] left-[0%] sm:bottom-[22%] sm:left-[5%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <Rocket className="text-[#10b981]" size={18} sm:size={24} />
+                <Rocket className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Problem Solver</span>
             </motion.div>
@@ -245,7 +245,7 @@ const Hero = () => {
               className="absolute top-[38%] -left-[5%] sm:left-[0%] flex flex-col items-center gap-1 sm:gap-2 z-30"
             >
               <div className="w-10 h-10 sm:w-14 sm:h-14 rounded-full bg-[#0a0a0a] border-2 border-[#10b981]/50 flex items-center justify-center shadow-[0_0_15px_rgba(16,185,129,0.3)]">
-                <Code className="text-[#10b981]" size={18} sm:size={24} />
+                <Code className="text-[#10b981] w-[18px] h-[18px] sm:w-6 sm:h-6" />
               </div>
               <span className="text-[10px] sm:text-xs font-bold text-white shadow-black drop-shadow-lg">Code Enthusiast</span>
             </motion.div>
